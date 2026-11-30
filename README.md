@@ -1,4 +1,4 @@
-# UNIDAD-5-MeTODOS-DE-ORDENAMIENTO
+# UNIDAD-5-METODOS-DE-ORDENAMIENTO
 
 
 Nombre: isis mayte gomez chavez
